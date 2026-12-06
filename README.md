@@ -49,7 +49,7 @@
 
 Continuously learning, building projects, improving my technical skills, and exploring opportunities to create meaningful solutions through technology.
 
-**Thanks for visiting my profile! 😊**## Hi there 👋
+**Thanks for visiting my profile! 
 
 <!--
 **Alan10-lang/Alan10-lang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
