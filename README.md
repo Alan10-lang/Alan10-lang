@@ -31,6 +31,20 @@
 - Artificial Intelligence & Machine Learning
 - Generative AI
 
+## 🎓 Education & Certifications
+
+- 🐍 **Python Bootcamp**
+  - Completed hands-on projects and mastered core and advanced Python concepts.
+
+- 🌐 **Web Development Internship**
+  - Gained practical experience in frontend technologies.
+
+- 🤖 **Machine Learning**
+  - Developed an understanding of machine learning concepts, algorithms, and practical applications.
+
+- 📊 **Data Science and Analytics with Python**
+  - Gained knowledge of data analysis, data visualization, and analytical techniques using Python.
+
 ### 🚀 What I'm Working Towards
 
 Continuously learning, building projects, improving my technical skills, and exploring opportunities to create meaningful solutions through technology.
