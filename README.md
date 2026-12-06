@@ -10,7 +10,7 @@
 ### 📫 Let's Connect!
 
 - 📸 Instagram: [@___.alaann.__](https://www.instagram.com/___.alaann.__/)
-- 💼 LinkedIn: [Add your LinkedIn profile](https://www.linkedin.com/in/alan-paulose-178050291/)
+- 💼 LinkedIn: [Alan Paulose](https://www.linkedin.com/in/alan-paulose-178050291/)
 - 🐙 GitHub: [My GitHub Profile](https://github.com/Alan10-lang)
 
 ### 🎓 Education & Experience
