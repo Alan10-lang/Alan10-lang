@@ -31,7 +31,7 @@
 
 ### 🏅 Leadership & Event Experience
 - **Core Team Member | BRAHMA '26**
-  - Contributed to organizing a National Level Techno-Cultural Fest.
+  - Contributed to organizing a National Level Techno-Cultural Fest at Adi Shankara Institute of Engineering and Technology (ASIET).
 
 - **Core Member | ASHWAMEDHA '26**
   - Contributed to organizing a National Level Technical Fest at Adi Shankara Institute of Engineering and Technology (ASIET).
