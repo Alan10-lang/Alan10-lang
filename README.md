@@ -13,19 +13,28 @@
 - 💼 LinkedIn: [Alan Paulose](https://www.linkedin.com/in/alan-paulose-178050291/)
 - 🐙 GitHub: [My GitHub Profile](https://github.com/Alan10-lang)
 
-🎓 Education & Experience
+## 🎓 Education & Experience
 
-B.Tech in Computer Science and Engineering – Expected Graduation: April 2027
+### 🎓 Education
+- **B.Tech – Computer Science and Engineering**
+  - Expected Graduation: April 2027
 
-Web Development Internship – Pacelab: Hands-on experience with HTML, CSS, JavaScript, Python, and Flask.
+### 💼 Internships
+- **Web Development Intern | Pacelab**
+  - Worked with HTML, CSS, JavaScript, Python, and Flask.
 
-Machine Learning Internship – Facein Technologies: Gained practical exposure to machine learning concepts, algorithms, and applications.
+- **Machine Learning Intern | Facein Technologies**
+  - Gained practical exposure to machine learning concepts, algorithms, and real-world applications.
 
-Data Science and Analytics with Python Internship – ICT Academy of Kerala: Developed practical knowledge of data analysis, data visualization, and analytical techniques using Python.
+- **Data Science & Analytics with Python Intern | ICT Academy of Kerala**
+  - Developed practical knowledge of data analysis, data visualization, and analytical techniques using Python.
 
-Core Team Member – BRAHMA '26: National Level Techno-Cultural Fest.
+### 🏅 Leadership & Event Experience
+- **Core Team Member | BRAHMA '26**
+  - Contributed to organizing a National Level Techno-Cultural Fest.
 
-Core Member – ASHWAMEDHA '26: National Level Technical Fest at ASIET.
+- **Core Member | ASHWAMEDHA '26**
+  - Contributed to organizing a National Level Technical Fest at Adi Shankara Institute of Engineering and Technology (ASIET).
 
 ### 🛠️ Technical Interests
 
